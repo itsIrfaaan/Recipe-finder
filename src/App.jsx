@@ -62,7 +62,7 @@ export default function App() {
     <div className="app">
       <header>
         <h1>🍽️ Recipe Finder</h1>
-        <p>Powered by TheMealDB</p>
+        <p>Powered by Irfan</p>
       </header>
 
       <div className="tabs">
